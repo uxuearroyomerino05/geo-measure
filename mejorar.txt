@@ -1,0 +1,41 @@
+Identificación mejorar:
+- romboide 
+    mal detectado 4 vertices
+        F053 
+            raya altura intermedia marcada como 
+            numeronumero base metido en el grupo de figuras
+            figura contorno correcto en general menos vertice en numero mal metido en figura
+            numero real bien reconocido
+        F046
+            cuadricula mal borrada
+            figura y numeros reales en el mismo grupo
+        F022
+            imagen borrosa --> borrar
+    clasificado como trapecio
+        F004
+            mete el 4 en el grupo de la figura
+        F030 
+            contorno bien detectado
+            marcada lina de rayas de altura como numero
+            angulos: [np.float64(47.33940423142154), np.float64(113.63683751343386), np.float64(66.85943890906938), np.float64(132.16431934607527)]
+        F042
+            demasiado margen de tamaño grupo marca ruido como numero (los más grandes son la figura y los dos numeros reales)
+            contorno figura bien detectado
+            numeros (los que no son ruido) bien detectados
+            ángulos: [np.float64(48.384811220127524), np.float64(113.13263166616682), np.float64(67.87349103923168), np.float64(130.609066074474)]
+    + demasiado margen de puntos y marca grupos que no son numeros
+- semicirculo
+    F094
+        numero bien detectado
+        base recta bien detectada
+        curva divida en aristas (si es curvo realmente el semicirculo)
+    F037
+        numero mal reconocido, esta en dos grupos separados
+        curva no recuperada al binarizar
+
+    F070
+        bien detectado tanto numeros como figura
++ figura compuesta
+
+Comandos:
+python evaluar.py --split test --nivel A B --salida resultados/evaluacion_test_A_B.csv

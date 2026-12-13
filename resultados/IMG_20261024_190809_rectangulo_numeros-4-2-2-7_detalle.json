@@ -1,0 +1,131 @@
+{
+    "figura": {
+        "tipo": "rectangulo",
+        "parametros": {
+            "numero_vertices": 4,
+            "longitudes_lados": [
+                882.25,
+                1228.94,
+                855.93,
+                1077.07
+            ],
+            "angulos": [
+                92.0,
+                86.4,
+                83.5,
+                98.1
+            ],
+            "vertices": [
+                [
+                    44,
+                    61
+                ],
+                [
+                    23,
+                    943
+                ],
+                [
+                    1251,
+                    895
+                ],
+                [
+                    1121,
+                    49
+                ]
+            ]
+        }
+    },
+    "numeros": [
+        {
+            "valor": 4,
+            "parametros": {
+                "digitos": [
+                    4
+                ],
+                "confianza": 0.6,
+                "giro": 0,
+                "alternativas": [
+                    1,
+                    7,
+                    6
+                ],
+                "fuerza_alternativas": [
+                    20.0,
+                    1.1247830426907033,
+                    1.1007941010395397
+                ],
+                "posicion": [
+                    1244,
+                    1139,
+                    226,
+                    336
+                ]
+            }
+        },
+        {
+            "valor": 2,
+            "parametros": {
+                "digitos": [
+                    2
+                ],
+                "confianza": 1.0,
+                "giro": 0,
+                "alternativas": [],
+                "fuerza_alternativas": [],
+                "posicion": [
+                    1889,
+                    492,
+                    302,
+                    263
+                ]
+            }
+        },
+        {
+            "valor": 2,
+            "parametros": {
+                "digitos": [
+                    2
+                ],
+                "confianza": 1.0,
+                "giro": 0,
+                "alternativas": [],
+                "fuerza_alternativas": [],
+                "posicion": [
+                    1959,
+                    1732,
+                    286,
+                    327
+                ]
+            }
+        },
+        {
+            "valor": 7,
+            "parametros": {
+                "digitos": [
+                    7
+                ],
+                "confianza": 1.0,
+                "giro": -30,
+                "alternativas": [
+                    4,
+                    0
+                ],
+                "fuerza_alternativas": [
+                    1.1217440585020177,
+                    1.0984534668798482
+                ],
+                "posicion": [
+                    2639,
+                    1102,
+                    238,
+                    328
+                ]
+            }
+        }
+    ],
+    "calculos": {
+        "parametros": {},
+        "area": null,
+        "diametro": null
+    }
+}

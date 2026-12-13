@@ -1,0 +1,79 @@
+﻿id;nombre;archivo;origen;grupo_figura;tipo;nivel;fondo;split;medidas;area;perimetro;angulo_foto;luz;notas
+F101;C_rect-semicirculo-4x3_liso_01;IMG_20261025_174347.jpg;nueva;G38;compuesta;C;liso;test;ancho=4 alto=3 semicirculo_diametro=3;15.53;15.71;90;normal;
+F100;C_casa-4x3-tejado_liso_03;IMG_20261025_174336.jpg;nueva;G35;compuesta;C;liso;test;rect=4x3 tejado=3-4-5;18;18;90;normal;Tramo compartido=min(5,4)=4: perimetro 18
+F099;C_L-5x7_liso_03;IMG_20261025_174324.jpg;nueva;G36;compuesta;C;liso;test;base=5 alto_total=7 grosor_horizontal=2 grosor_vertical=1;15;24;90;normal;Por verificar
+F098;C_pista-6x3_liso_04;IMG_20261025_174313.jpg;nueva;G37;compuesta;C;liso;test;ancho=6 alto=3 semicirculos_diametro=3;25.07;21.42;90;normal;
+F097;C_ventana-arco-3x4_liso_03;IMG_20261025_174249.jpg;nueva;G34;compuesta;C;liso;test;ancho=3 alto=4 semicirculo_diametro=3;15.53;15.71;0;sombra_baja;
+F096;B_trapecio-6-3-h4_liso_02;IMG_20261025_174239.jpg;nueva;G30;trapecio;B;liso;test;base1=6 base2=3 altura=4;18;17.54;90;sombra_media;Trapecio simetrico (isosceles)
+F095;B_triangulo-b6-h4_liso_02;IMG_20261025_174228.jpg;nueva;G31;triangulo;B;liso;ajuste;base=6 altura=4;12;16;90;sombra_alto;Altura al centro de la base (simetrico)
+F094;B_semicirculo-d4_liso_02;IMG_20261025_174219.jpg;nueva;G32;semicirculo;B;liso;test;diametro=4;6.28;10.28;90;sombra_alta;
+F093;C_parcela-8x6-radio2_liso_03;IMG_20261025_174206.jpg;nueva;G33;compuesta;C;liso;test;ancho=6 alto=8 circulo_radio=2;35.43;28;90;sombra_media;"Area = rectangulo - circulo; perimetro = exterior"
+F092;A_triangulo-4-5-6_liso_03;IMG_20261025_174048.jpg;nueva;G28;triangulo;A;liso;test;a=4 b=5 c=6;9.92;15;90;normal;
+F091;A_rectangulo-2x7_liso_04;IMG_20261025_174035.jpg;nueva;G29;rectangulo;A;liso;test;ancho=2 alto=7;14;18;90;sombra_baja;
+F090;A_triangulo-rect-3-4_liso_03;IMG_20261025_173954.jpg;nueva;G27;triangulo;A;liso;test;cateto1=3 cateto2=4;6;12;90;normal;Hipotenusa=5 (no escrita)
+F089;A_circulo-diametro6_liso_03;IMG_20261025_173943.jpg;nueva;G26;circulo;A;liso;test;diametro=6;28.27;18.85;90;sombra_baja;Diametro de lado a lado
+F088;A_circulo-radio3_liso_03;IMG_20261025_173931.jpg;nueva;G25;circulo;A;liso;test;radio=3;28.27;18.85;90;sombra_baja;Radio con punto central
+F087;C_pista-6x3_liso_03;IMG_20261025_173846.jpg;nueva;G37;compuesta;C;liso;test;ancho=6 alto=3 semicirculos_diametro=3;25.07;21.42;45;sombra_media;Restos de lineas de otras figuras en el borde de la imagen
+F085;C_parcela-8x6-radio2_liso_02;IMG_20261025_173814.jpg;nueva;G33;compuesta;C;liso;test;ancho=6 alto=8 circulo_radio=2;35.43;28;45;sombra_media;"Area = rectangulo - circulo; perimetro = exterior"
+F084;C_L-5x7_liso_02;IMG_20261025_173748.jpg;nueva;G36;compuesta;C;liso;test;base=5 alto_total=7 grosor_horizontal=2 grosor_vertical=1;15;24;45;sombra_alta;Por verificar
+F083;C_casa-4x3-tejado_liso_02;IMG_20261025_173742.jpg;nueva;G35;compuesta;C;liso;test;rect=4x3 tejado=3-4-5;18;18;45;sombra_alta;Tramo compartido=min(5,4)=4: perimetro 18
+F082;C_ventana-arco-3x4_liso_02;IMG_20261025_173733.jpg;nueva;G34;compuesta;C;liso;test;ancho=3 alto=4 semicirculo_diametro=3;15.53;15.71;45;sombra_altisima;
+F081;A_rectangulo-2x7_liso_03;IMG_20261025_173724.jpg;nueva;G29;rectangulo;A;liso;test;ancho=2 alto=7;14;18;45;sombra_media;
+F079;A_triangulo-4-5-6_liso_02;IMG_20261025_173650.jpg;nueva;G28;triangulo;A;liso;test;a=4 b=5 c=6;9.92;15;45;sombra_alta;
+F078;A_triangulo-rect-3-4_liso_02;IMG_20261025_173538.jpg;nueva;G27;triangulo;A;liso;test;cateto1=3 cateto2=4;6;12;45;sombra_alta;Hipotenusa=5 (no escrita)
+F077;A_circulo-diametro6_liso_02;IMG_20261025_173453.jpg;nueva;G26;circulo;A;liso;test;diametro=6;28.27;18.85;45;normal;Diametro de lado a lado
+F076;A_circulo-radio3_liso_02;IMG_20261025_173132.jpg;nueva;G25;circulo;A;liso;test;radio=3;28.27;18.85;45;sombra_media;Radio con punto central
+F075;C_pista-6x3_liso_01;IMG_20261025_172859.jpg;nueva;G37;compuesta;C;liso;test;ancho=6 alto=3 semicirculos_diametro=3;25.07;21.42;0;normal;
+F074;C_L-5x7_liso_01;IMG_20261025_172843.jpg;nueva;G36;compuesta;C;liso;test;base=5 alto_total=7 grosor_horizontal=2 grosor_vertical=1;15;24;0;normal;Por verificar
+F073;C_casa-4x3-tejado_liso_01;IMG_20261025_172840.jpg;nueva;G35;compuesta;C;liso;test;rect=4x3 tejado=3-4-5;18;18;0;sombra_baja;Tramo compartido=min(5,4)=4: perimetro 18
+F072;C_ventana-arco-3x4_liso_01;IMG_20261025_172835.jpg;nueva;G34;compuesta;C;liso;test;ancho=3 alto=4 semicirculo_diametro=3;15.53;15.71;0;sombra_baja;
+F071;C_parcela-8x6-radio2_liso_01;IMG_20261025_172814.jpg;nueva;G33;compuesta;C;liso;test;ancho=6 alto=8 circulo_radio=2;35.43;28;0;sombra_baja;"Area = rectangulo - circulo; perimetro = exterior"
+F070;B_semicirculo-d4_liso_01;IMG_20261025_172804.jpg;nueva;G32;semicirculo;B;liso;test;diametro=4;6.28;10.28;0;normal;
+F069;B_triangulo-b6-h4_liso_01;IMG_20261025_172742.jpg;nueva;G31;triangulo;B;liso;ajuste;base=6 altura=4;12;16;0;normal;Altura al centro de la base (simetrico)
+F068;B_trapecio-6-3-h4_liso_01;IMG_20261025_172727.jpg;nueva;G30;trapecio;B;liso;test;base1=6 base2=3 altura=4;18;17.54;0;normal;Trapecio simetrico (isosceles)
+F067;A_rectangulo-2x7_liso_01;IMG_20261025_172636.jpg;nueva;G29;rectangulo;A;liso;test;ancho=2 alto=7;14;18;0;sombra_baja;
+F066;A_triangulo-4-5-6_liso_01;IMG_20261025_172631.jpg;nueva;G28;triangulo;A;liso;test;a=4 b=5 c=6;9.92;15;0;sombra_baja;
+F065;A_triangulo-rect-3-4_liso_01;IMG_20261025_172613.jpg;nueva;G27;triangulo;A;liso;test;cateto1=3 cateto2=4;6;12;0;sombra_baja;Hipotenusa=5 (no escrita)
+F064;A_circulo-diametro6_liso_01;IMG_20261025_172607.jpg;nueva;G26;circulo;A;liso;test;diametro=6;28.27;18.85;0;sombra_baja;Diametro de lado a lado
+F063;A_circulo-radio3_liso_01;IMG_20261025_172602.jpg;nueva;G25;circulo;A;liso;test;radio=3;28.27;18.85;0;sombra_media;Radio con punto central
+F062;A_cuadrado-1_cuadriculado_04;IMG_20261025_090335.jpg;antigua;G22;cuadrado;A;cuadriculado;test;lado=1;1;4;15;normal;
+F061;A_triangulo-3-2-2_cuadriculado_02;IMG_20261025_090329.jpg;antigua;G24;triangulo;A;cuadriculado;ajuste;a=3 b=2 c=2;1.98;7;20;normal;
+F058;A_rectangulo-2x1_liso_02;IMG_20261025_090308.jpg;antigua;G02;rectangulo;A;liso;test;ancho=2 alto=1;2;6;45;normal;
+F057;A_triangulo-3-3-1_liso_03;IMG_20261025_090304.jpg;antigua;G01;triangulo;A;liso;ajuste;a=3 b=3 c=1;1.48;7;0;normal;
+F055;A_rectangulo-3x2_cuadriculado_03;IMG_20261024_194338.jpg;antigua;G14;rectangulo;A;cuadriculado;ajuste;ancho=2 alto=3;6;10;90;oscura;Ya sin la foto del archivo MIUI (eliminada)
+F054;A_circulo-radio2_cuadriculado_06;IMG_20261024_194332.jpg;antigua;G06;circulo;A;cuadriculado;ajuste;radio=2;12.57;12.57;90;oscura;Radio con linea al borde
+F053;B_romboide-b4-h2_cuadriculado_06;IMG_20261024_194328.jpg;antigua;G04;romboide;B;cuadriculado;test;base=4 altura=2;8;;90;oscura;Falta definir el desplazamiento t del lado oblicuo: solo area
+F051;C_L-4x5_cuadriculado_02;IMG_20261024_194319.jpg;antigua;G18;compuesta;C;cuadriculado;test;rect1=2x4 rect2=3x2 compartido=2;14;18;90;normal;Por verificar: que numero es de cada rectangulo
+F050;B_semicirculo-d3_cuadriculado_03;IMG_20261024_194316.jpg;antigua;G21;semicirculo;B;cuadriculado;ajuste;diametro=3;3.53;7.71;90;oscura;
+F048;A_cuadrado-1_cuadriculado_03;IMG_20261024_194301.jpg;antigua;G22;cuadrado;A;cuadriculado;test;lado=1;1;4;90;luz;
+F047;A_circulo-radio2_cuadriculado_05;IMG_20261024_194255.jpg;antigua;G06;circulo;A;cuadriculado;ajuste;radio=2;12.57;12.57;90;normal;Radio con linea al borde
+F046;B_romboide-b4-h2_cuadriculado_05;IMG_20261024_194248.jpg;antigua;G04;romboide;B;cuadriculado;test;base=4 altura=2;8;;90;luz;Falta definir el desplazamiento t del lado oblicuo: solo area
+F045;A_cuadrado-1_cuadriculado_02;IMG_20261024_194154.jpg;antigua;G22;cuadrado;A;cuadriculado;test;lado=1;1;4;0;normal;
+F044;A_circulo-radio2_cuadriculado_04;IMG_20261024_194149.jpg;antigua;G06;circulo;A;cuadriculado;ajuste;radio=2;12.57;12.57;10;luz;Radio con linea al borde
+F043;A_cuadrado-2_cuadriculado_02;IMG_20261024_194129.jpg;antigua;G15;cuadrado;A;cuadriculado;ajuste;lado=2;4;8;40;normal;
+F042;B_romboide-b4-h2_cuadriculado_04;IMG_20261024_194126.jpg;antigua;G04;romboide;B;cuadriculado;test;base=4 altura=2;8;;90;normal;Falta definir el desplazamiento t del lado oblicuo: solo area
+F041;A_rectangulo-3x2_cuadriculado_02;IMG_20261024_194123.jpg;antigua;G14;rectangulo;A;cuadriculado;ajuste;ancho=3 alto=2;6;10;100;normal;Ya sin la foto del archivo MIUI (eliminada)
+F040;A_triangulo-3-2-2_cuadriculado_01;IMG_20261024_194118.jpg;antigua;G24;triangulo;A;cuadriculado;ajuste;a=3 b=2 c=2;1.98;7;90;normal;
+F039;A_triangulo-rect-2-3_cuadriculado_01;IMG_20261024_194116.jpg;antigua;G23;triangulo_rectangulo;A;cuadriculado;ajuste;cateto1=2 cateto2=3;3;8.61;80;normal;
+F038;A_cuadrado-1_cuadriculado_01;IMG_20261024_194113.jpg;antigua;G22;cuadrado;A;cuadriculado;test;lado=1;1;4;90;normal;
+F037;B_semicirculo-d3_cuadriculado_01;IMG_20261024_194110.jpg;antigua;G21;semicirculo;B;cuadriculado;ajuste;diametro=3;3.53;7.71;45;normal;
+F035;C_L-4x5_cuadriculado_01;IMG_20261024_194104.jpg;antigua;G18;compuesta;C;cuadriculado;test;rect1=2x4 rect2=3x2 compartido=2;14;18;90;normal;Por verificar: que numero es de cada rectangulo
+F033;C_rect-semicirculo-2x3_cuadriculado_01;IMG_20261024_194059.jpg;antigua;G16;compuesta;C;cuadriculado;test;ancho=3 alto=2 semicirculo_diametro=2;7.57;11.14;90;normal;Semicirculo debajo
+F032;A_circulo-radio2_cuadriculado_03;IMG_20261024_194057.jpg;antigua;G06;circulo;A;cuadriculado;ajuste;radio=2;12.57;12.57;90;normal;Radio con linea al borde
+F031;A_cuadrado-2_cuadriculado_01;IMG_20261024_194055.jpg;antigua;G15;cuadrado;A;cuadriculado;ajuste;lado=2;4;8;90;normal;
+F030;B_romboide-b4-h2_cuadriculado_03;IMG_20261024_194052.jpg;antigua;G04;romboide;B;cuadriculado;test;base=4 altura=2;8;;90;normal;Falta definir el desplazamiento t del lado oblicuo: solo area
+F029;A_rectangulo-3x2_cuadriculado_01;IMG_20261024_194049.jpg;antigua;G14;rectangulo;A;cuadriculado;ajuste;ancho=2 alto=3;6;10;90;normal;Ya sin la foto del archivo MIUI (eliminada)
+F023;B_rombo-d5-d4_liso_03;IMG_20261024_191102.jpg;antigua;G07;rombo;B;liso;ajuste;diagonal1=5 diagonal2=4;10;12.81;0;normal;Numeros = diagonales completas (confirmado)
+F022;B_romboide-b4-h2_liso_02;IMG_20261024_191054.jpg;antigua;G04;romboide;B;liso;test;base=4 altura=2;8;;20;sombra_media;Falta definir el desplazamiento t del lado oblicuo: solo area
+F021;A_rectangulo-2x6_liso_02;IMG_20261024_191046.jpg;antigua;G05;rectangulo;A;liso;ajuste;ancho=6 alto=2;12;16;10;sombra_media;
+F020;A_circulo-radio2_liso_02;IMG_20261024_191038.jpg;antigua;G06;circulo;A;liso;ajuste;radio=2;12.57;12.57;20;sombra_media;Radio con linea al borde
+F019;B_trapecio-4-5-h3_liso_02;IMG_20261024_191030.jpg;antigua;G03;trapecio;B;liso;ajuste;base1=4 base2=5 altura=3;13.5;15.08;10;sombra_baja;Trapecio simetrico (isosceles)
+F018;A_triangulo-3-3-1_liso_02;IMG_20261024_191015.jpg;antigua;G01;triangulo;A;liso;ajuste;a=3 b=3 c=1;1.48;7;0;normal;
+F008;B_rombo-d5-d4_liso_02;IMG_20261024_190912.jpg;antigua;G07;rombo;B;liso;ajuste;diagonal1=5 diagonal2=4;10;12.81;0;normal;Numeros = diagonales completas (confirmado)
+F007;B_rombo-d5-d4_liso_01;IMG_20261024_190908.jpg;antigua;G07;rombo;B;liso;ajuste;diagonal1=5 diagonal2=4;10;12.81;0;luz;Numeros = diagonales completas (confirmado)
+F006;A_circulo-radio2_liso_01;IMG_20261024_190847.jpg;antigua;G06;circulo;A;liso;ajuste;radio=2;12.57;12.57;90;sombra_baja;Radio con linea al borde
+F005;A_rectangulo-2x6_liso_01;IMG_20261024_190845.jpg;antigua;G05;rectangulo;A;liso;ajuste;ancho=6 alto=2;12;16;90;sombra_baja;
+F004;B_romboide-b4-h2_liso_01;IMG_20261024_190842.jpg;antigua;G04;romboide;B;liso;test;base=4 altura=2;8;;90;sombra;Falta definir el desplazamiento t del lado oblicuo: solo area
+F003;B_trapecio-4-5-h3_liso_01;IMG_20261024_190812.jpg;antigua;G03;trapecio;B;liso;ajuste;base1=4 base2=5 altura=3;13.5;15.08;0;normal;Trapecio simetrico (isosceles)
+F002;A_rectangulo-2x1_liso_01;IMG_20261024_190809.jpg;antigua;G02;rectangulo;A;liso;test;ancho=2 alto=1;2;6;0;normal;
+F001;A_triangulo-3-3-1_liso_01;IMG_20261024_190804.jpg;antigua;G01;triangulo;A;liso;ajuste;a=3 b=3 c=1;1.48;7;0;normal;

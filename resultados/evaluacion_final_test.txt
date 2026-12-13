@@ -1,0 +1,61 @@
+[1/50] F101 compuesta            -> compuesta              area ok: True
+[2/50] F100 compuesta            -> compuesta              area ok: True
+[3/50] F099 compuesta            -> compuesta              area ok: False
+[4/50] F098 compuesta            -> compuesta              area ok: True
+[5/50] F097 compuesta            -> compuesta              area ok: True
+[6/50] F096 trapecio             -> trapecio               area ok: True
+[7/50] F094 semicirculo          -> semicirculo            area ok: True
+[8/50] F093 compuesta            -> compuesta              area ok: True
+[9/50] F092 triangulo            -> triangulo_escaleno     area ok: True
+[10/50] F091 rectangulo           -> rectangulo             area ok: False
+[11/50] F090 triangulo            -> triangulo_isosceles    area ok: False
+[12/50] F089 circulo              -> circulo                area ok: True
+[13/50] F088 circulo              -> circulo                area ok: True
+[14/50] F087 compuesta            -> poligono_6_lados       area ok: False
+[15/50] F085 compuesta            -> compuesta              area ok: True
+[16/50] F084 compuesta            -> poligono_8_lados       area ok: False
+[17/50] F083 compuesta            -> compuesta              area ok: True
+[18/50] F082 compuesta            -> compuesta              area ok: False
+[19/50] F081 rectangulo           -> rectangulo             area ok: True
+[20/50] F079 triangulo            -> triangulo_isosceles    area ok: True
+[21/50] F078 triangulo            -> triangulo_isosceles    area ok: True
+[22/50] F077 circulo              -> circulo                area ok: True
+[23/50] F076 circulo              -> circulo                area ok: True
+[24/50] F075 compuesta            -> compuesta              area ok: True
+[25/50] F074 compuesta            -> rectangulo             area ok: False
+[26/50] F073 compuesta            -> poligono_9_lados       area ok: False
+[27/50] F072 compuesta            -> compuesta              area ok: True
+[28/50] F071 compuesta            -> compuesta              area ok: True
+[29/50] F070 semicirculo          -> semicirculo            area ok: True
+[30/50] F068 trapecio             -> trapecio               area ok: True
+[31/50] F067 rectangulo           -> rectangulo             area ok: True
+[32/50] F066 triangulo            -> triangulo_isosceles    area ok: True
+[33/50] F065 triangulo            -> triangulo_isosceles    area ok: True
+[34/50] F064 circulo              -> circulo                area ok: True
+[35/50] F063 circulo              -> circulo                area ok: True
+[36/50] F062 cuadrado             -> cuadrado               area ok: True
+[37/50] F058 rectangulo           -> rectangulo             area ok: False
+[38/50] F053 romboide             -> romboide               area ok: True
+[39/50] F051 compuesta            -> compuesta              area ok: False
+[40/50] F048 cuadrado             -> compuesta              area ok: False
+[41/50] F046 romboide             -> compuesta              area ok: False
+[42/50] F045 cuadrado             -> cuadrado               area ok: False
+[43/50] F042 romboide             -> romboide               area ok: True
+[44/50] F038 cuadrado             -> cuadrado               area ok: False
+[45/50] F035 compuesta            -> compuesta              area ok: False
+[46/50] F033 compuesta            -> compuesta              area ok: False
+[47/50] F030 romboide             -> romboide               area ok: True
+[48/50] F022 romboide             -> compuesta              area ok: False
+[49/50] F004 romboide             -> romboide               area ok: False
+[50/50] F002 rectangulo           -> rectangulo             area ok: False
+
+tipo                    n  tipo ok  calculado  area ok  perim ok
+circulo                 6        6          6        6         6
+compuesta              19       15         12       10        10
+cuadrado                4        3          2        1         1
+rectangulo              5        5          5        2         2
+romboide                6        4          4        3         0
+semicirculo             2        2          2        2         2
+trapecio                2        2          2        2         2
+triangulo               6        6          6        5         5
+TOTAL                  50       43         39       31        28

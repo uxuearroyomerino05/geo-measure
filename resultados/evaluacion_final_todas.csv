@@ -1,0 +1,79 @@
+﻿id;archivo;split;nivel;tipo_esperado;tipo_detectado;numeros;area_esperada;area;perimetro_esperado;perimetro;tipo_ok;area_ok;perimetro_ok;error;segundos
+F101;IMG_20261025_174347.jpg;test;C;compuesta;compuesta;[3, 4, 3];15.53;15.534291735288518;15.71;15.712388980384688;True;True;True;;2.7
+F100;IMG_20261025_174336.jpg;test;C;compuesta;compuesta;[3, 4, 5, 3, 4];18;18.0;18;18;True;True;True;;3.9
+F099;IMG_20261025_174324.jpg;test;C;compuesta;compuesta;[4, 1, 2, 5];15;;24;;True;False;False;;3.0
+F098;IMG_20261025_174313.jpg;test;C;compuesta;compuesta;[3, 6];25.07;25.068583470577032;21.42;21.424777960769376;True;True;True;;1.6
+F097;IMG_20261025_174249.jpg;test;C;compuesta;compuesta;[3, 3, 4];15.53;15.534291735288518;15.71;15.712388980384688;True;True;True;;9.3
+F096;IMG_20261025_174239.jpg;test;B;trapecio;trapecio;[3, 4, 6];18;18.0;17.54;17.546568181332457;True;True;True;;7.9
+F095;IMG_20261025_174228.jpg;ajuste;B;triangulo;triangulo_isosceles;[4, 6];12;12.0;16;16.0;True;True;True;;10.9
+F094;IMG_20261025_174219.jpg;test;B;semicirculo;semicirculo;[4];6.28;6.283185307179586;10.28;10.283185307179586;True;True;True;;7.9
+F093;IMG_20261025_174206.jpg;test;C;compuesta;compuesta;[8, 2, 6];35.43;35.43362938564083;28;28.0;True;True;True;;4.0
+F092;IMG_20261025_174048.jpg;test;A;triangulo;triangulo_escaleno;[5, 4, 6];9.92;9.921567416492215;15;15.0;True;True;True;;2.9
+F091;IMG_20261025_174035.jpg;test;A;rectangulo;rectangulo;[3, 2];14;6.0;18;10.0;True;False;False;;8.5
+F090;IMG_20261025_173954.jpg;test;A;triangulo;triangulo_isosceles;[1, 3];6;1.5;12;7.16227766016838;True;False;False;;3.3
+F089;IMG_20261025_173943.jpg;test;A;circulo;circulo;[6];28.27;28.274333882308138;18.85;18.84955592153876;True;True;True;;5.0
+F088;IMG_20261025_173931.jpg;test;A;circulo;circulo;[3];28.27;28.274333882308138;18.85;18.84955592153876;True;True;True;;6.4
+F087;IMG_20261025_173846.jpg;test;C;compuesta;poligono_6_lados;[None];25.07;;21.42;;False;False;False;;4.5
+F085;IMG_20261025_173814.jpg;test;C;compuesta;compuesta;[6, 8, 6, 2];35.43;35.43362938564083;28;28.0;True;True;True;;8.0
+F084;IMG_20261025_173748.jpg;test;C;compuesta;poligono_8_lados;[7, 5, 1, 2];15;;24;;False;False;False;;14.6
+F083;IMG_20261025_173742.jpg;test;C;compuesta;compuesta;[4, 4, 5, 3, 3];18;18.0;18;18;True;True;True;;13.1
+F082;IMG_20261025_173733.jpg;test;C;compuesta;compuesta;[3, None];15.53;20.304291735288515;15.71;18.892388980384688;True;False;False;;8.5
+F081;IMG_20261025_173724.jpg;test;A;rectangulo;rectangulo;[2, 7];14;14.0;18;18.0;True;True;True;;7.3
+F079;IMG_20261025_173650.jpg;test;A;triangulo;triangulo_isosceles;[6, 5, 4];9.92;9.921567416492215;15;15.0;True;True;True;;3.9
+F078;IMG_20261025_173538.jpg;test;A;triangulo;triangulo_isosceles;[3, 4];6;6.0;12;12.0;True;True;True;;12.0
+F077;IMG_20261025_173453.jpg;test;A;circulo;circulo;[6];28.27;28.274333882308138;18.85;18.84955592153876;True;True;True;;2.8
+F076;IMG_20261025_173132.jpg;test;A;circulo;circulo;[3];28.27;28.274333882308138;18.85;18.84955592153876;True;True;True;;8.2
+F075;IMG_20261025_172859.jpg;test;C;compuesta;compuesta;[3, 6];25.07;25.068583470577032;21.42;21.424777960769376;True;True;True;;4.3
+F074;IMG_20261025_172843.jpg;test;C;compuesta;rectangulo;[5, 2];15;10.0;24;14.0;False;False;False;;5.0
+F073;IMG_20261025_172840.jpg;test;C;compuesta;poligono_9_lados;[4, 5, 4, 3, 3];18;;18;;False;False;False;;5.7
+F072;IMG_20261025_172835.jpg;test;C;compuesta;compuesta;[3, 3, 4];15.53;15.534291735288518;15.71;15.712388980384688;True;True;True;;5.5
+F071;IMG_20261025_172814.jpg;test;C;compuesta;compuesta;[8, 6, 2];35.43;35.43362938564083;28;28.0;True;True;True;;6.5
+F070;IMG_20261025_172804.jpg;test;B;semicirculo;semicirculo;[4];6.28;6.283185307179586;10.28;10.283185307179586;True;True;True;;2.8
+F069;IMG_20261025_172742.jpg;ajuste;B;triangulo;triangulo_isosceles;[4, 6];12;12.0;16;16.0;True;True;True;;1.7
+F068;IMG_20261025_172727.jpg;test;B;trapecio;trapecio;[4, 6, 3];18;18.0;17.54;17.546784672973555;True;True;True;;4.1
+F067;IMG_20261025_172636.jpg;test;A;rectangulo;rectangulo;[7, 2];14;14.0;18;18.0;True;True;True;;5.6
+F066;IMG_20261025_172631.jpg;test;A;triangulo;triangulo_isosceles;[5, 6, 4];9.92;9.921567416492215;15;15.0;True;True;True;;4.9
+F065;IMG_20261025_172613.jpg;test;A;triangulo;triangulo_isosceles;[4, 3];6;6.0;12;12.0;True;True;True;;5.6
+F064;IMG_20261025_172607.jpg;test;A;circulo;circulo;[6];28.27;28.274333882308138;18.85;18.84955592153876;True;True;True;;6.1
+F063;IMG_20261025_172602.jpg;test;A;circulo;circulo;[5, 3];28.27;28.274333882308138;18.85;18.84955592153876;True;True;True;;7.3
+F062;IMG_20261025_090335.jpg;test;A;cuadrado;cuadrado;[1];1;1.0;4;4.0;True;True;True;;5.1
+F061;IMG_20261025_090329.jpg;ajuste;A;triangulo;triangulo_equilatero;[3, 2, 2];1.98;1.984313483298443;7;7.0;True;True;True;;3.5
+F058;IMG_20261025_090308.jpg;test;A;rectangulo;rectangulo;[4, 2, 2, 7];2;;6;;True;False;False;;11.0
+F057;IMG_20261025_090304.jpg;ajuste;A;triangulo;triangulo_equilatero;[3, 1, 3];1.48;1.479019945774904;7;7.0;True;True;True;;3.2
+F055;IMG_20261024_194338.jpg;ajuste;A;rectangulo;rectangulo;[2, 3];6;6.0;10;10.0;True;True;True;;3.4
+F054;IMG_20261024_194332.jpg;ajuste;A;circulo;circulo;[1];12.57;3.141592653589793;12.57;6.283185307179586;True;False;False;;2.3
+F053;IMG_20261024_194328.jpg;test;B;romboide;romboide;[2, 4];8;8.0;;;True;True;;;4.5
+F051;IMG_20261024_194319.jpg;test;C;compuesta;compuesta;[None, 2, 2, 7, 2, 3, 3, 2];14;6;18;10;True;False;False;;2.9
+F050;IMG_20261024_194316.jpg;ajuste;B;semicirculo;triangulo_isosceles;[3, 1];3.53;;7.71;;False;False;False;;3.2
+F048;IMG_20261024_194301.jpg;test;A;cuadrado;compuesta;[4, 7];1;;4;;False;False;False;;2.9
+F047;IMG_20261024_194255.jpg;ajuste;A;circulo;circulo;[2];12.57;12.566370614359172;12.57;12.566370614359172;True;True;True;;2.4
+F046;IMG_20261024_194248.jpg;test;B;romboide;compuesta;[4];8;12.2452;;13.759999999999998;False;False;;;3.5
+F045;IMG_20261024_194154.jpg;test;A;cuadrado;cuadrado;[1, 4];1;;4;;True;False;False;;4.4
+F044;IMG_20261024_194149.jpg;ajuste;A;circulo;circulo;[2];12.57;3.141592653589793;12.57;6.283185307179586;True;False;False;;1.8
+F043;IMG_20261024_194129.jpg;ajuste;A;cuadrado;compuesta;[];4;;8;;False;False;False;;1.8
+F042;IMG_20261024_194126.jpg;test;B;romboide;romboide;[1, 4, 2, None, 1];8;8.0;;;True;True;;;2.6
+F041;IMG_20261024_194123.jpg;ajuste;A;rectangulo;triangulo_escaleno;[];6;;10;;False;False;False;;1.9
+F040;IMG_20261024_194118.jpg;ajuste;A;triangulo;triangulo_equilatero;[2, 3, 2];1.98;1.984313483298443;7;7.0;True;True;True;;4.1
+F039;IMG_20261024_194116.jpg;ajuste;A;triangulo_rectangulo;triangulo_isosceles;[2, 3];3;3.0;8.61;8.60555127546399;True;True;True;;3.1
+F038;IMG_20261024_194113.jpg;test;A;cuadrado;cuadrado;[4, 4];1;16.0;4;16.0;True;False;False;;1.9
+F037;IMG_20261024_194110.jpg;ajuste;B;semicirculo;triangulo_isosceles;[3];3.53;;7.71;;False;False;False;;2.7
+F035;IMG_20261024_194104.jpg;test;C;compuesta;compuesta;[7, 2, 2, 4, 2, 3, 3, 2];14;;18;;True;False;False;;2.6
+F033;IMG_20261024_194059.jpg;test;C;compuesta;compuesta;[3];7.57;;11.14;;True;False;False;;1.8
+F032;IMG_20261024_194057.jpg;ajuste;A;circulo;circulo;[2];12.57;3.141592653589793;12.57;6.283185307179586;True;False;False;;2.3
+F031;IMG_20261024_194055.jpg;ajuste;A;cuadrado;cuadrilatero;[];4;;8;;False;False;False;;2.0
+F030;IMG_20261024_194052.jpg;test;B;romboide;romboide;[4, 2];8;8.0;;;True;True;;;3.8
+F029;IMG_20261024_194049.jpg;ajuste;A;rectangulo;rectangulo;[3, 2];6;6.0;10;10.0;True;True;True;;4.5
+F023;IMG_20261024_191102.jpg;ajuste;B;rombo;poligono_5_lados;[4, 1];10;;12.81;;False;False;False;;4.9
+F022;IMG_20261024_191054.jpg;test;B;romboide;compuesta;[None, 1];8;;;;False;False;;;5.0
+F021;IMG_20261024_191046.jpg;ajuste;A;rectangulo;rectangulo;[2, 6, 2];12;12.0;16;16.0;True;True;True;;5.2
+F020;IMG_20261024_191038.jpg;ajuste;A;circulo;circulo;[None, 8];12.57;201.06192982974676;12.57;50.26548245743669;True;False;False;;3.5
+F019;IMG_20261024_191030.jpg;ajuste;B;trapecio;trapecio;[None, 1, 4, 3, 7];13.5;;15.08;;True;False;False;;9.8
+F018;IMG_20261024_191015.jpg;ajuste;A;triangulo;triangulo_equilatero;[3, 1, 3];1.48;1.479019945774904;7;7.0;True;True;True;;3.7
+F008;IMG_20261024_190912.jpg;ajuste;B;rombo;rombo;[4];10;;12.81;;True;False;False;;2.1
+F007;IMG_20261024_190908.jpg;ajuste;B;rombo;rombo;[4];10;;12.81;;True;False;False;;1.9
+F006;IMG_20261024_190847.jpg;ajuste;A;circulo;circulo;[];12.57;;12.57;;True;False;False;;1.4
+F005;IMG_20261024_190845.jpg;ajuste;A;rectangulo;compuesta;[2, 2, 6];12;;16;;False;False;False;;3.0
+F004;IMG_20261024_190842.jpg;test;B;romboide;romboide;[2];8;;;;True;False;;;1.7
+F003;IMG_20261024_190812.jpg;ajuste;B;trapecio;trapecio;[3, 4, 5];13.5;13.5;15.08;15.08337632058933;True;True;True;;2.9
+F002;IMG_20261024_190809.jpg;test;A;rectangulo;rectangulo;[4, 2, 2, 7];2;;6;;True;False;False;;3.4
+F001;IMG_20261024_190804.jpg;ajuste;A;triangulo;triangulo_equilatero;[3, 1, 3];1.48;1.479019945774904;7;7.0;True;True;True;;2.4

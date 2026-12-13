@@ -1,0 +1,70 @@
+IMG_20261025_174228.jpg: cifras [4, 6], 2 recortes, 2 guardados
+IMG_20261025_172742.jpg: cifras [4, 6], 2 recortes, 2 guardados
+IMG_20261025_090329.jpg: cifras [2, 3], 3 recortes, 3 guardados
+IMG_20261025_090304.jpg: cifras [1, 3], 3 recortes, 3 guardados
+IMG_20261024_194338.jpg: cifras [2, 3], 2 recortes, 2 guardados
+IMG_20261024_194332.jpg: cifras [2], 1 recortes, 1 guardados
+IMG_20261024_194316.jpg: cifras [3], 2 recortes, 2 guardados
+IMG_20261024_194255.jpg: cifras [2], 1 recortes, 1 guardados
+IMG_20261024_194149.jpg: cifras [2], 1 recortes, 1 guardados
+IMG_20261024_194129.jpg: descartada (recortes no fiables)
+IMG_20261024_194123.jpg: descartada (recortes no fiables)
+IMG_20261024_194118.jpg: cifras [2, 3], 3 recortes, 3 guardados
+IMG_20261024_194116.jpg: cifras [2, 3], 2 recortes, 2 guardados
+IMG_20261024_194110.jpg: cifras [3], 1 recortes, 1 guardados
+IMG_20261024_194057.jpg: cifras [2], 1 recortes, 1 guardados
+IMG_20261024_194055.jpg: descartada (recortes no fiables)
+IMG_20261024_194049.jpg: cifras [2, 3], 2 recortes, 2 guardados
+IMG_20261024_191102.jpg: cifras [4, 5], 2 recortes, 1 guardados
+IMG_20261024_191046.jpg: cifras [2, 6], 3 recortes, 2 guardados
+IMG_20261024_191038.jpg: cifras [2], 2 recortes, 2 guardados
+IMG_20261024_191030.jpg: cifras [3, 4, 5], 5 recortes, 1 guardados
+IMG_20261024_191015.jpg: cifras [1, 3], 3 recortes, 3 guardados
+IMG_20261024_190912.jpg: cifras [4, 5], 1 recortes, 1 guardados
+IMG_20261024_190908.jpg: cifras [4, 5], 1 recortes, 1 guardados
+IMG_20261024_190847.jpg: descartada (recortes no fiables)
+IMG_20261024_190845.jpg: cifras [2, 6], 3 recortes, 3 guardados
+IMG_20261024_190812.jpg: cifras [3, 4, 5], 3 recortes, 3 guardados
+IMG_20261024_190804.jpg: cifras [1, 3], 3 recortes, 3 guardados
+Por cifra: {1: 3, 2: 16, 3: 15, 4: 7, 5: 1, 6: 4}
+
+Recortes guardados: 46 en C:\Users\uxue.arroyo\OneDrive - Universidad de Deusto\Escritorio\Vision por Computador\proyecto\entrenamiento\digitos_personalizados
+
+(vc) C:\Users\uxue.arroyo\OneDrive - Universidad de Deusto\Escritorio\Vision por Computador\proyecto>python entrenamiento/entrenar_modelo.py --rotadas 16000
+Leyendo MNIST local: C:\Users\uxue.arroyo\OneDrive - Universidad de Deusto\Escritorio\Vision por Computador\proyecto\datasets\MNIST\mnist_784.arff
+  Normalizadas 10000/60000 imágenes
+  Normalizadas 20000/60000 imágenes
+  Normalizadas 30000/60000 imágenes
+  Normalizadas 40000/60000 imágenes
+  Normalizadas 50000/60000 imágenes
+  Normalizadas 60000/60000 imágenes
+  Normalizadas 10000/10000 imágenes
+Generando ejemplos MNIST rotados...
+Buscando recortes personalizados en: C:\Users\uxue.arroyo\OneDrive - Universidad de Deusto\Escritorio\Vision por Computador\proyecto\entrenamiento\digitos_personalizados
+MNIST entrenamiento: 60000
+Variantes rotadas: 16000
+Recortes propios: 96
+Variantes de recortes propios: 384
+Total de muestras: 76480
+Entrenando KNN...
+Evaluando con las 10.000 imágenes oficiales de test...
+Exactitud MNIST test: 0.9569
+              precision    recall  f1-score   support
+
+           0     0.9739    0.9918    0.9828       980
+           1     0.9071    0.9982    0.9505      1135
+           2     0.9896    0.9186    0.9528      1032
+           3     0.9453    0.9762    0.9605      1010
+           4     0.9722    0.9246    0.9478       982
+           5     0.9680    0.9507    0.9593       892
+           6     0.9772    0.9864    0.9818       958
+           7     0.9217    0.9621    0.9415      1028
+           8     0.9844    0.9097    0.9456       974
+           9     0.9521    0.9455    0.9488      1009
+
+    accuracy                         0.9569     10000
+   macro avg     0.9592    0.9564    0.9571     10000
+weighted avg     0.9581    0.9569    0.9569     10000
+
+Modelo guardado en: C:\Users\uxue.arroyo\OneDrive - Universidad de Deusto\Escritorio\Vision por Computador\proyecto\entrenamiento\modelo_digitos.joblib
+Métricas guardadas en: C:\Users\uxue.arroyo\OneDrive - Universidad de Deusto\Escritorio\Vision por Computador\proyecto\entrenamiento\metricas_entrenamiento.json

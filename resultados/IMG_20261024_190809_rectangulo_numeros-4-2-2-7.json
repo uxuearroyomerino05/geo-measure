@@ -1,0 +1,533 @@
+{
+    "calidad": {
+        "dispersion": 5.025282441321137
+    },
+    "clasificacion": {
+        "figura": {
+            "id": 1,
+            "componentes": 12,
+            "x": 1477,
+            "y": 776,
+            "ancho": 1242,
+            "alto": 978,
+            "area": 258722,
+            "proporcion": 1.27
+        },
+        "numeros": [
+            {
+                "id": 7,
+                "componentes": 2,
+                "x": 1254,
+                "y": 1149,
+                "ancho": 206,
+                "alto": 316,
+                "area": 25555,
+                "proporcion": 0.65
+            },
+            {
+                "id": 3,
+                "componentes": 1,
+                "x": 1899,
+                "y": 502,
+                "ancho": 282,
+                "alto": 243,
+                "area": 27904,
+                "proporcion": 1.16
+            },
+            {
+                "id": 12,
+                "componentes": 2,
+                "x": 1969,
+                "y": 1742,
+                "ancho": 266,
+                "alto": 307,
+                "area": 28151,
+                "proporcion": 0.87
+            },
+            {
+                "id": 6,
+                "componentes": 1,
+                "x": 2649,
+                "y": 1112,
+                "ancho": 218,
+                "alto": 308,
+                "area": 23257,
+                "proporcion": 0.71
+            }
+        ],
+        "ruido": [
+            {
+                "id": 2,
+                "componentes": 1,
+                "x": 2141,
+                "y": 360,
+                "ancho": 23,
+                "alto": 21,
+                "area": 345,
+                "proporcion": 1.1
+            },
+            {
+                "id": 4,
+                "componentes": 1,
+                "x": 667,
+                "y": 765,
+                "ancho": 13,
+                "alto": 12,
+                "area": 123,
+                "proporcion": 1.08
+            },
+            {
+                "id": 5,
+                "componentes": 1,
+                "x": 1683,
+                "y": 1038,
+                "ancho": 1,
+                "alto": 3,
+                "area": 3,
+                "proporcion": 0.33
+            },
+            {
+                "id": 8,
+                "componentes": 1,
+                "x": 714,
+                "y": 1275,
+                "ancho": 40,
+                "alto": 37,
+                "area": 1007,
+                "proporcion": 1.08
+            },
+            {
+                "id": 9,
+                "componentes": 1,
+                "x": 2642,
+                "y": 1523,
+                "ancho": 12,
+                "alto": 11,
+                "area": 96,
+                "proporcion": 1.09
+            },
+            {
+                "id": 10,
+                "componentes": 1,
+                "x": 1675,
+                "y": 1551,
+                "ancho": 4,
+                "alto": 5,
+                "area": 17,
+                "proporcion": 0.8
+            },
+            {
+                "id": 11,
+                "componentes": 1,
+                "x": 1516,
+                "y": 1656,
+                "ancho": 4,
+                "alto": 2,
+                "area": 5,
+                "proporcion": 2.0
+            },
+            {
+                "id": 13,
+                "componentes": 1,
+                "x": 1026,
+                "y": 2206,
+                "ancho": 16,
+                "alto": 15,
+                "area": 165,
+                "proporcion": 1.07
+            }
+        ]
+    },
+    "regiones": [
+        {
+            "imagen": {
+                "forma": [
+                    336,
+                    226
+                ],
+                "tipo_dato": "uint8"
+            },
+            "posicion": [
+                1244,
+                1139,
+                226,
+                336
+            ]
+        },
+        {
+            "imagen": {
+                "forma": [
+                    263,
+                    302
+                ],
+                "tipo_dato": "uint8"
+            },
+            "posicion": [
+                1889,
+                492,
+                302,
+                263
+            ]
+        },
+        {
+            "imagen": {
+                "forma": [
+                    327,
+                    286
+                ],
+                "tipo_dato": "uint8"
+            },
+            "posicion": [
+                1959,
+                1732,
+                286,
+                327
+            ]
+        },
+        {
+            "imagen": {
+                "forma": [
+                    328,
+                    238
+                ],
+                "tipo_dato": "uint8"
+            },
+            "posicion": [
+                2639,
+                1102,
+                238,
+                328
+            ]
+        }
+    ],
+    "numeros": [
+        {
+            "numero": 4,
+            "digitos": [
+                4
+            ],
+            "confianza": 0.6,
+            "giro": 0,
+            "alternativas": [
+                1,
+                7,
+                6
+            ],
+            "fuerza_alternativas": [
+                20.0,
+                1.1247830426907033,
+                1.1007941010395397
+            ],
+            "posicion": [
+                1244,
+                1139,
+                226,
+                336
+            ]
+        },
+        {
+            "numero": 2,
+            "digitos": [
+                2
+            ],
+            "confianza": 1.0,
+            "giro": 0,
+            "alternativas": [],
+            "fuerza_alternativas": [],
+            "posicion": [
+                1889,
+                492,
+                302,
+                263
+            ]
+        },
+        {
+            "numero": 2,
+            "digitos": [
+                2
+            ],
+            "confianza": 1.0,
+            "giro": 0,
+            "alternativas": [],
+            "fuerza_alternativas": [],
+            "posicion": [
+                1959,
+                1732,
+                286,
+                327
+            ]
+        },
+        {
+            "numero": 7,
+            "digitos": [
+                7
+            ],
+            "confianza": 1.0,
+            "giro": -30,
+            "alternativas": [
+                4,
+                0
+            ],
+            "fuerza_alternativas": [
+                1.1217440585020177,
+                1.0984534668798482
+            ],
+            "posicion": [
+                2639,
+                1102,
+                238,
+                328
+            ]
+        }
+    ],
+    "figura": {
+        "tipo": "rectangulo",
+        "numero_vertices": 4,
+        "longitudes_lados": [
+            882.25,
+            1228.94,
+            855.93,
+            1077.07
+        ],
+        "angulos": [
+            92.0,
+            86.4,
+            83.5,
+            98.1
+        ],
+        "vertices": [
+            [
+                44,
+                61
+            ],
+            [
+                23,
+                943
+            ],
+            [
+                1251,
+                895
+            ],
+            [
+                1121,
+                49
+            ]
+        ]
+    },
+    "curva": null,
+    "vertices": {
+        "forma": [
+            4,
+            2
+        ],
+        "tipo_dato": "int32"
+    },
+    "origen_figura": [
+        1467,
+        766
+    ],
+    "asociaciones": {
+        "lado_1": [
+            {
+                "numero": 4,
+                "posicion": [
+                    1244,
+                    1139,
+                    226,
+                    336
+                ],
+                "centro": [
+                    1357,
+                    1307
+                ],
+                "punto_elemento": [
+                    1499,
+                    1310
+                ],
+                "distancia": 142.53,
+                "asociado": true
+            }
+        ],
+        "lado_2": [
+            {
+                "numero": 2,
+                "posicion": [
+                    1959,
+                    1732,
+                    286,
+                    327
+                ],
+                "centro": [
+                    2102,
+                    1896
+                ],
+                "punto_elemento": [
+                    2094,
+                    1685
+                ],
+                "distancia": 210.26,
+                "asociado": true
+            }
+        ],
+        "lado_3": [
+            {
+                "numero": 7,
+                "posicion": [
+                    2639,
+                    1102,
+                    238,
+                    328
+                ],
+                "centro": [
+                    2758,
+                    1266
+                ],
+                "punto_elemento": [
+                    2660,
+                    1281
+                ],
+                "distancia": 99.53,
+                "asociado": true
+            }
+        ],
+        "lado_4": [
+            {
+                "numero": 2,
+                "posicion": [
+                    1889,
+                    492,
+                    302,
+                    263
+                ],
+                "centro": [
+                    2040,
+                    624
+                ],
+                "punto_elemento": [
+                    2042,
+                    821
+                ],
+                "distancia": 197.59,
+                "asociado": true
+            }
+        ]
+    },
+    "lineas_interiores": [],
+    "medidas": {},
+    "objeto_geometrico": null,
+    "avisos": [
+        "Las medidas de lados opuestos no coinciden; se evita calcular.",
+        "Verifica visualmente los dígitos reconocidos antes de utilizar los cálculos: la confianza de KNN no está calibrada."
+    ],
+    "imagen_figura": {
+        "forma": [
+            998,
+            1262
+        ],
+        "tipo_dato": "uint8"
+    },
+    "grosor_trazo": 37.18880081176758,
+    "analisis_celdas": {
+        "principal": {
+            "forma": [
+                4471,
+                1,
+                2
+            ],
+            "tipo_dato": "int32"
+        },
+        "celdas": [
+            {
+                "contorno": {
+                    "forma": [
+                        76,
+                        1,
+                        2
+                    ],
+                    "tipo_dato": "int32"
+                },
+                "cuerda": null,
+                "vertices": {
+                    "forma": [
+                        4,
+                        2
+                    ],
+                    "tipo_dato": "float64"
+                },
+                "area": 626452.5,
+                "forma": "cuadrilatero"
+            }
+        ],
+        "factor_cierre": 1.8
+    },
+    "anillos": [],
+    "estanque": null,
+    "imagen_poligono": {
+        "forma": [
+            998,
+            1262
+        ],
+        "tipo_dato": "uint8"
+    },
+    "imagen_resultado": {
+        "forma": [
+            3072,
+            4096,
+            3
+        ],
+        "tipo_dato": "uint8"
+    },
+    "diagnostico_preprocesamiento": {
+        "perspectiva": {
+            "aplicada": false,
+            "motivo": "No se ha detectado una página completa con suficiente confianza."
+        },
+        "binarizacion": {
+            "tamano": [
+                4096,
+                3072
+            ],
+            "metodo": "iluminacion_plana_3_canales",
+            "umbral_oscuridad": 0.08,
+            "crecimiento_px": 12,
+            "reintentos_cierre": 1,
+            "perfil": "normal"
+        },
+        "cuadricula": {
+            "detectada": false,
+            "lineas_horizontales": 0,
+            "lineas_verticales": 0,
+            "familias_detectadas": {
+                "0": 8,
+                "45": 5,
+                "135": 9,
+                "90": 5
+            },
+            "angulos_familias": null,
+            "eliminada": false
+        },
+        "recuadro_exterior": {
+            "detectado": false,
+            "eliminado": false,
+            "lados": {
+                "arriba": [],
+                "abajo": [],
+                "izquierda": [],
+                "derecha": []
+            }
+        },
+        "rotacion_aplicada_grados": 0.0,
+        "rotacion_motivo": "Se conserva la orientación de la figura; no se gira la imagen sin una referencia fiable de los bordes de la hoja."
+    },
+    "parametros_agrupamiento": {
+        "distancia_maxima_px": 37,
+        "componentes_minimos_figura": 3,
+        "componentes_minimos_recuperacion": 1,
+        "componentes_detectados": 26,
+        "grupos_detectados": 13,
+        "recuperacion_numeros": {
+            "activada": false,
+            "candidatos": 0
+        }
+    }
+}
