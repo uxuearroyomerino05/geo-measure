@@ -1,8 +1,167 @@
-# Reconocimiento de figuras geométricas mediante visión por computador
+# GeoMeasure — Hand-Drawn Geometric Figure Recognition and Measurement
+
+[English](#english) | [Español](#español)
+
+---
+
+# English
+
+## 1. Description
+
+GeoMeasure is a university project developed for the **Computer Vision Fundamentals** course. It processes photographs of hand-drawn geometric figures to recognize their shapes, identify the numbers indicating their measurements, and associate them with the corresponding sides or elements.
+
+Based on this information, the system reconstructs the figures and calculates their area and perimeter whenever sufficient measurements are available.
+
+It recognizes simple figures, figures with auxiliary elements, and compositions made up of several figures.
+
+## 2. Technologies
+
+- **Python:** programming language.
+- **OpenCV:** image processing and analysis.
+- **NumPy:** numerical operations and matrix handling.
+- **scikit-learn:** training and use of the KNN classifier.
+- **SciPy:** loading the MNIST dataset.
+- **Joblib:** saving and loading the trained model.
+
+## 3. Installation and execution
+
+Python and the dependencies listed in `requirements.txt` are required.
+
+From the project's root directory, run:
+
+```bash
+pip install -r requirements.txt
+```
+
+To process an image:
+
+```bash
+python main.py
+```
+
+By default, the following image is processed:
+
+```text
+datasets/Imagenes/IMG_20261024_190809.jpg
+```
+
+Another image can also be specified:
+
+```bash
+python main.py datasets/Imagenes/IMG_20261025_172804.jpg
+```
+
+Additional options:
+
+```bash
+python main.py path/to/image.jpg --nombre prueba
+python main.py path/to/image.jpg --sin-debug
+```
+
+- `--nombre`: base name for the generated files.
+- `--sin-debug`: prevents intermediate processing images from being saved.
+
+The trained KNN model is automatically loaded from `entrenamiento/modelo_digitos.joblib`.
+
+## 4. Model training
+
+The model is trained using the `entrenamiento/entrenar_modelo.py` script and the MNIST dataset included in `datasets/MNIST/`.
+
+To train it again:
+
+```bash
+python entrenamiento/entrenar_modelo.py
+```
+
+Training uses 60,000 MNIST images, adds 12,000 rotated examples by default, and evaluates the model using the official 10,000-image test set.
+
+Custom handwritten digits can also be included. To do so, save images containing a single digit in the folder corresponding to its label:
+
+```text
+entrenamiento/digitos_personalizados/
+    0/
+    1/
+    2/
+    ...
+    9/
+```
+
+PNG, JPG, JPEG, BMP, TIFF, and WEBP images are supported. There is no need to resize or binarize them manually.
+
+Training generates the following files:
+
+- `entrenamiento/modelo_digitos.joblib`: trained KNN model.
+- `entrenamiento/metricas_entrenamiento.json`: training metrics and configuration.
+
+## 5. Project structure
+
+- `main.py`: program entry point.
+- `pipeline.py`: coordinates the different processing stages.
+- `procesamiento_imagen.py`: image preprocessing and binarization.
+- `agrupamiento_componentes.py`: component grouping and separation.
+- `reconocimiento_digitos.py`: digit recognition using KNN.
+- `reconocimiento_figuras.py`: geometric figure identification and reconstruction.
+- `asociacion.py`: association of numbers and measurements with figure elements.
+- `figuras.py`: geometric classes and properties.
+- `compuestas.py`: handling of composite figures.
+- `calculos.py`: geometric operations and calculations.
+- `guardar_resultados.py`: saving results.
+- `evaluar.py`: system evaluation by comparing results with expected values.
+- `entrenamiento/`: model, metrics, and training scripts.
+- `datasets/`: datasets and photographs used.
+- `resultados/`: execution and evaluation results.
+
+## 6. Results
+
+When an image is processed, the system generates:
+
+- A JSON file containing the recognized figure, detected numbers, measurements, and available calculations.
+- An image showing the recognition result and detected annotations.
+- Intermediate debugging images, unless `--sin-debug` is used.
+
+The evaluation results included in the project are located in `resultados/`, both for the complete set of 78 photographs and for the 50-photograph test set.
+
+## 7. Evaluation
+
+The system can be evaluated automatically using `evaluar.py`, which compares the program's output with the expected values defined in `datasets/Imagenes/imagenes_info.csv`.
+
+To evaluate all 78 photographs:
+
+```bash
+python evaluar.py --salida resultados/evaluacion_todas.csv
+```
+
+To evaluate only the 50 photographs in the test set:
+
+```bash
+python evaluar.py --split test --salida resultados/evaluacion_test.csv
+```
+
+The evaluation checks:
+
+- **Classification:** whether the detected figure type matches the expected one. The different triangle classes are grouped as triangles.
+- **Area:** a calculation is considered correct when the relative error is 3% or less.
+- **Perimeter:** the same 3% tolerance criterion is used.
+
+At the end, a summary of the results by figure type is displayed, and a CSV file containing the individual result for each photograph is generated.
+
+The script also allows the tolerance to be changed or specific levels and identifiers to be selected through its arguments.
+
+## 8. Limitations
+
+Recognition depends on photograph quality, lighting, stroke thickness, and the separation between numbers and lines.
+
+There are also difficulties with some auxiliary lines, digits close to figures, and certain geometric compositions. Perspective correction is not generalized to all photographs.
+
+When the recognized measurements are insufficient or inconsistent, the system may be unable to calculate the area or perimeter.
+
+---
+
+# Español
 
 ## 1. Descripción
 
-El proyecto procesa fotografías de figuras geométricas dibujadas a mano para reconocer sus formas, identificar los números que indican sus medidas y asociarlos a los lados o elementos correspondientes.
+**GeoMeasure** es un proyecto universitario realizado para la asignatura **Fundamentos de la Visión por Computador**. El proyecto procesa fotografías de figuras geométricas dibujadas a mano para reconocer sus formas, identificar los números que indican sus medidas y asociarlos a los lados o elementos correspondientes.
 
 A partir de esta información, el sistema reconstruye las figuras y calcula su área y perímetro cuando dispone de medidas suficientes.
 
